@@ -20,8 +20,14 @@ class EnsureRole
         }
 
         if (! in_array($user->role, $roles, true)) {
+            $tujuan = match ($user->role) {
+                'kasubag' => route('kasubag.permohonan.index'),
+                'petugas' => route('petugas.permohonan.index'),
+                default => route('permohonan.index'),
+            };
+
             return redirect()
-                ->route('sk.index')
+                ->to($tujuan)
                 ->with('error', 'Anda tidak memiliki akses ke menu tersebut.');
         }
 

@@ -58,7 +58,7 @@
                         Proposal atau rencana kegiatan magang.
                     </li>
                 </ul>
-                <a href="{{ route('sk.index') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
+                <a href="{{ route('permohonan.create') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
             </article>
 
             <article class="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-6">
@@ -77,7 +77,7 @@
                         Identitas peneliti.
                     </li>
                 </ul>
-                <a href="{{ route('sk.index') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
+                <a href="{{ route('permohonan.create') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
             </article>
 
             <article class="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-6">
@@ -96,7 +96,7 @@
                         Domisili sekretariat organisasi.
                     </li>
                 </ul>
-                <a href="{{ route('sk.index') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
+                <a href="{{ route('permohonan.create') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
             </article>
 
             <article class="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-6">
@@ -115,7 +115,7 @@
                         Susunan kepanitiaan.
                     </li>
                 </ul>
-                <a href="{{ route('sk.index') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
+                <a href="{{ route('permohonan.create') }}" class="btn-primary mt-1 self-start">Ajukan Surat</a>
             </article>
         </div>
 

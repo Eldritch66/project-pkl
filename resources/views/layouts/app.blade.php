@@ -22,16 +22,23 @@
                     class="nav-link {{ request()->routeIs('home') ? 'is-active' : '' }}">Beranda</a>
                 <a href="{{ route('buat-surat') }}"
                     class="nav-link {{ request()->routeIs('buat-surat') ? 'is-active' : '' }}">Buat Surat</a>
+                <a href="{{ route('lacak') }}"
+                    class="nav-link {{ request()->routeIs('lacak') ? 'is-active' : '' }}">Lacak</a>
 
                 @auth
                     @if (auth()->user()->isPetugas())
+                        <a href="{{ route('petugas.permohonan.index') }}"
+                            class="nav-link {{ request()->routeIs('petugas.permohonan.*') ? 'is-active' : '' }}">Permohonan</a>
                         <a href="{{ route('daftar-surat') }}"
                             class="nav-link {{ request()->routeIs('daftar-surat') ? 'is-active' : '' }}">Daftar Surat</a>
                         <a href="{{ route('disposisi.index') }}"
                             class="nav-link {{ request()->routeIs('disposisi.*') ? 'is-active' : '' }}">Disposisi</a>
+                    @elseif (auth()->user()->isKasubag())
+                        <a href="{{ route('kasubag.permohonan.index') }}"
+                            class="nav-link {{ request()->routeIs('kasubag.permohonan.*') ? 'is-active' : '' }}">Persetujuan</a>
                     @else
-                        <a href="{{ route('sk.index') }}"
-                            class="nav-link {{ request()->routeIs('sk.*') ? 'is-active' : '' }}">Berkas Saya</a>
+                        <a href="{{ route('permohonan.index') }}"
+                            class="nav-link {{ request()->routeIs('permohonan.*') ? 'is-active' : '' }}">Permohonan Saya</a>
                     @endif
                 @endauth
 

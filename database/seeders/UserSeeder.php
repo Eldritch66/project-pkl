@@ -28,5 +28,15 @@ class UserSeeder extends Seeder
                 'role' => 'pemohon',
             ],
         );
+
+        User::updateOrCreate(
+            ['username' => 'kasubag'],
+            [
+                'name' => 'Kasubag Umum',
+                'email' => 'kasubag@simardi.local',
+                'password' => 'kasubag123',
+                'role' => 'kasubag',
+            ],
+        );
     }
 }

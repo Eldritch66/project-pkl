@@ -29,9 +29,11 @@ class LoginController extends Controller
 
         $request->session()->regenerate();
 
-        $default = $request->user()->isPetugas()
-            ? route('home')
-            : route('sk.index');
+        $default = match (true) {
+            $request->user()->isPetugas() => route('home'),
+            $request->user()->isKasubag() => route('kasubag.permohonan.index'),
+            default => route('permohonan.index'),
+        };
 
         return redirect()->intended($default);
     }
